@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+body{
+    background-color: #67C090;
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+.cabeçalho{
+    width: 100%;
+    height: 140px;
+    background-color: #DDF4E7 ;
+    display: flex;  
+    align-items: center;
+}
+
+.logomarca{
+    display: flex;
+    margin-left: 70px;
+    margin-right: 55px;
+}
+
+.logo{
+    width: 150px;
+    height: 100px;
+}
+
+#input{
+    width: 830px;
+    height: 57px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    margin-right: 70px;
+    box-shadow:  2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+#input::placeholder{
+    font-size: 16px;
+    color: #8C8888;
+}
+
+.btnCadastro{
+    background-color: #26667F;
+    color: #ffffff;
+    width: 289px;
+    height: 57px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    box-shadow:  2px 4px 5px rgba(0, 0, 0, 0.25);
+}
+
+#boxCategoria{
+    background-color: #26667F;
+    width: 100%;
+    height: 48px;
+    box-shadow:  0px 4px 5px rgba(0, 0, 0, 0.25);
+    justify-content: center;
+    display: flex;
+    
+}
+
+.btn1{
+    background-color: #26667F;
+    border: none;
+    font-size: 18px;
+    margin-right: 50px;
+    margin-left: 30px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.btn{
+    background-color: #26667F;
+    border: none;
+    font-size: 18px;
+    margin-right: 50px;
+    cursor: pointer;
+    color: #ffffff;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+}
+
+.BoxProdutos {
+    width: 100%;
+    padding: 0 40px;
+    margin-top: 20px;
+}
+
+
+/* Título */
+.BoxProdutos h1 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+    margin-left: 5%;
+    margin-top: 30px;
+}
+
+/* Grade de cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+    padding: 0 40px; /* Dá um respiro nas laterais */
+    width: 100%;
+    box-sizing: border-box; /* Garante que padding não quebre o layout */
+}
+
+
+/* Card individual */
+.card {
+    width: 100%;
+    height: 290px;
+    background-color: #e4f7ed;
+    border-radius: 10px;
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    cursor: pointer;
+}
+
+/* Efeito ao passar o mouse */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 16px rgba(0, 0, 0, 0.35);
+}
